@@ -1,0 +1,10 @@
+{
+  "id": "time-awareness-suite",
+  "name": "Time Awareness Suite",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Time Progress Widget and Time Tracker for Obsidian.",
+  "author": "tbh",
+  "authorUrl": "",
+  "isDesktopOnly": false
+}
